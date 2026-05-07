@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LIST HARGA JASTEB</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+body{
+    background:#000;
+    color:#00ffe1;
+    font-family:'Orbitron',sans-serif;
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:420px;
+    border:2px solid #00ffe1;
+    border-radius:25px;
+    padding:20px;
+    background:#050505;
+    box-shadow:0 0 25px #00ffe177;
+}
+
+.menu{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.menu button{
+    background:#0a0a0a;
+    color:#00ffe1;
+    border:1px solid #00ffe1;
+    padding:10px 18px;
+    border-radius:10px;
+    font-family:'Orbitron',sans-serif;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.menu button:hover{
+    background:#00ffe122;
+    transform:scale(1.05);
+}
+
+.title{
+    text-align:center;
+    font-size:26px;
+    margin-top:-5px;
+    margin-bottom:25px;
+    text-shadow:0 0 15px #00ffe1;
+}
+
+.item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#0b0b0b;
+    border:1px solid #00ffe133;
+    border-radius:14px;
+    padding:18px;
+    margin-bottom:15px;
+    text-decoration:none;
+    transition:0.2s;
+}
+
+.item:hover{
+    background:#00ffe11a;
+    transform:scale(1.02);
+}
+
+.price{
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.ress{
+    color:#00ffe1;
+    font-size:18px;
+}
+
+.footer{
+    text-align:center;
+    color:#999;
+    font-size:11px;
+    margin-top:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="menu">
+        <button onclick="showHarga()">LIST HARGA</button>
+
+        <button onclick="window.location.href='https://chat.whatsapp.com/LNc9C37UaR3Hu1QSGJ8bnf'">
+            KOMUNITAS
+        </button>
+    </div>
+
+    <div class="title">
+        💸 LIST HARGA RESS JASTEB 💸
+    </div>
+
+    <div id="hargaMenu">
+
+        <a class="item"
+        href="https://wa.me/6285709653941?text=Bg%20aku%20mau%20beli%20500p%20dong">
+            <span class="price">Rp500</span>
+            <span class="ress">15 RESS</span>
+        </a>
+
+        <a class="item"
+        href="https://wa.me/6285709653941?text=Bg%20aku%20mau%20beli%201k%20dong">
+            <span class="price">Rp1.000</span>
+            <span class="ress">25 RESS</span>
+        </a>
+
+        <a class="item"
+        href="https://wa.me/6285709653941?text=Bg%20aku%20mau%20beli%202k%20dong">
+            <span class="price">Rp2.000</span>
+            <span class="ress">37 RESS</span>
+        </a>
+
+        <a class="item"
+        href="https://wa.me/6285709653941?text=Bg%20aku%20mau%20beli%205k%20dong">
+            <span class="price">Rp5.000</span>
+            <span class="ress">47 RESS</span>
+        </a>
+
+        <a class="item"
+        href="https://wa.me/6285709653941?text=Bg%20aku%20mau%20beli%2010k%20dong">
+            <span class="price">Rp10.000</span>
+            <span class="ress">58 RESS</span>
+        </a>
+
+        <a class="item"
+        href="https://wa.me/6285709653941?text=Bg%20aku%20mau%20beli%2015k%20dong">
+            <span class="price">Rp15.000</span>
+            <span class="ress">150 RESS</span>
+        </a>
+
+        <a class="item"
+        href="https://wa.me/6285709653941?text=Bg%20aku%20mau%20beli%2020k%20dong">
+            <span class="price">Rp20.000</span>
+            <span class="ress">250 RESS</span>
+        </a>
+
+    </div>
+
+    <div class="footer">
+        *Order via Admin1/2. Harga bisa berubah sewaktu-waktu
+    </div>
+
+</div>
+
+<script>
+function showHarga(){
+    document.getElementById("hargaMenu").style.display = "block";
+}
+</script>
+
+</body>
+</html>
